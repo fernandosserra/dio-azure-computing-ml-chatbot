@@ -1,0 +1,10 @@
+langchain>=0.3.0
+langchain-community
+langchain-google-genai
+langchain-core
+langchain-huggingface
+pypdf
+faiss-cpu
+python-dotenv
+sentence-transformers
+torch --index-url https://download.pytorch.org/whl/cpu
